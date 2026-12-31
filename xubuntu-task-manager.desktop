@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Xubuntu Task Manager
+GenericName=System Monitor
+Comment=Modern, elegant Linux task manager and system monitor for Xubuntu
+Exec=/home/antigravity/xubuntu-task-manager/.venv/bin/python3 /home/antigravity/xubuntu-task-manager/app.py
+Icon=utilities-system-monitor
+Terminal=false
+Categories=System;Monitor;XFCE;
+Keywords=task;manager;process;cpu;memory;monitor;xfce;xubuntu;
+StartupNotify=true
